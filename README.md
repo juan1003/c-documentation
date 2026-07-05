@@ -1,36 +1,78 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Learn C Programming
+
+A free, interactive Next.js course that teaches C programming to beginners.
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Features
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- **12 structured lessons** — from Hello World to structs and pointers
+- **Syntax-highlighted code blocks** with copy-to-clipboard
+- **Interactive exercises** with hints and solutions
+- **Case studies** of real-world C projects (SQLite, Linux, Redis, and more)
+- **Responsive design** with sidebar navigation on desktop
 
-## Learn More
+## Course Outline
 
-To learn more about Next.js, take a look at the following resources:
+1. Introduction to C
+2. Your First Program
+3. Variables & Data Types
+4. Input & Output
+5. Operators
+6. Control Flow
+7. Loops
+8. Functions
+9. Arrays
+10. Strings
+11. Pointers Basics
+12. Structs
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Advanced · Project Structure
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+13. Multi-File Projects
+14. Project Directory Structure
+15. Makefiles & Build Systems
 
-## Deploy on Vercel
+### Embedded Systems
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+16. Introduction to Embedded C
+17. Memory-Mapped I/O & Registers
+18. Interrupts & Real-Time Timing
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Operating Systems
+
+19. Processes & Memory Layout
+20. System Calls & the POSIX API
+21. Threads & Synchronization
+
+## Tech Stack
+
+- [Next.js 16](https://nextjs.org/) (App Router)
+- [React 19](https://react.dev/)
+- [Tailwind CSS 4](https://tailwindcss.com/)
+- TypeScript
+
+## Project Structure
+
+```
+src/
+├── app/                  # Next.js pages
+│   ├── case-studies/     # Case study list & detail routes
+│   ├── lessons/          # Lesson list & dynamic routes
+│   └── page.tsx          # Landing page
+├── components/           # UI components
+└── lib/
+    ├── case-studies.ts   # Case study content
+    └── lessons.ts        # Course content
+```
+
+## License
+
+MIT
